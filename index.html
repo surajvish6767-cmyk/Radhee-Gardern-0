@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radhee's Garden</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Karla:wght@500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Style+Script&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- ============================================================
+     📷  YOUR PHOTOS
+     1) Put your photo files in the same folder as index.html
+     2) Type the file name inside src=""      example: src="dress.jpg"
+     3) data-title = name of the photo, data-why = your reason
+     For a short video, change  <img ...>  to  <video ...></video>
+     ============================================================ -->
+<div id="my-photos" hidden>
+
+  <!-- 1. The blue dress day (page 2) -->
+  <img data-slot="dress" src="Blue-Dress.jpeg" alt=""
+       data-title="The blue day"
+       data-why="Because this is the colour my eyes still remember.">
+
+  <!-- 2. Early office days (page 3) -->
+  <img data-slot="met" src="Early-Office.jpeg" alt=""
+       data-title="Where we began"
+       data-why="Because a silly work question is where all of this started also this is the very first photo we have clicked so i have edited a bit.">
+
+  <!-- 3. The new office, your seats (page 4) -->
+  <img data-slot="office" src="New-seat.jpeg" alt=""
+       data-title="My seat beside you"
+       data-why="Because that seat gave me my best friend.">
+
+  <!-- 4. ISKCON evening (page 5) -->
+  <img data-slot="temple" src="Isckon.jpeg" alt=""
+       data-title="Date number one"
+       data-why="Because our first date began here, right after office , As i don't have any image for that so i have created that memory.">
+
+  <!-- 5. Tattoo day (page 6) -->
+  <img data-slot="tattoo" src="Tattoo.jpeg" alt=""
+       data-title="Yours and mine"
+       data-why="Because that day I wanted to share even your pain.">
+
+  <!-- 6. A video call (page 7) -->
+  <img data-slot="nights" src="Video-call.jpeg" alt=""
+       data-title="Our late nights"
+       data-why="Because even while you slept, I could not stop admiring you.">
+
+  <!-- 7. Her with flowers (page 8) -->
+  <img data-slot="flowers" src="Her-with-flowers.jpeg" alt=""
+       data-title="You, with flowers"
+       data-why="Because in my memories, flowers and you belong together.">
+
+  <!-- 8. Her smile (page 9) -->
+  <img data-slot="firsts" src="With-smile.jpeg" alt=""
+       data-title="That smile"
+       data-why="Because this smile makes me happy I was there to see it.">
+
+  <!-- 9. The two of you (page 11) -->
+  <img data-slot="us" src="Two of us.jpeg" alt=""
+       data-title="Just us"
+       data-why="Because in a moment like this, I needed nothing more.">
+
+</div>
+
+<!-- ============================================================
+     🎧  YOUR VOICE NOTE
+     Type your recording's file name inside src=""   example: src="voice.m4a"
+     ============================================================ -->
+<audio id="my-voice" src="Audio-file.mpeg" preload="none"></audio>
+
+<!-- ============================================================
+     💌  THE LETTER THE OWL BRINGS
+     Edit the words between <p> and </p>
+     ============================================================ -->
+<template id="my-letter">
+  <p>My Radhee, 🌸</p>
+
+  <p>I still remember the first time I saw you in that blue dress at the office. I never knew that one simple sight would eventually become the beginning of something so beautiful in my life. From those little conversations, random smiles, silly arguments, unexpected meetings, those moments of care, and all the memories we created, somewhere along the way, you became such a precious part of my everyday life. 💙✨</p>
+
+  <p>I don't know how to put all of it into words, but loving you has been one of the most beautiful feelings I have ever experienced. You made ordinary days special, little things worth remembering, and the simplest moments something I would want to live again. I have loved your smile, your childishness, your anger, your way of talking, your little habits, and even those moments when you didn't realise how beautiful you looked to me. 🌷😊</p>
+
+  <p>I hope you know that you have always deserved the softest kind of love, the kind that makes you feel safe, appreciated, understood and beautiful even on the days when you don't feel that way yourself. And if there is one thing I wish for you, it is that life gives you all of that and so much more. 🤍🌸</p>
+
+  <p>Maybe we weren't meant to walk together till the end, but I will never look at the time we spent together as something I wish hadn't happened. If I could go back to that day at the office, knowing everything that was yet to come, I would still choose to smile at the girl in that blue dress. 👗💙</p>
+
+  <p>Thank you for being a part of my life, for all the little moments, and for giving me memories that I will always hold close. I don't know what tomorrow looks like for either of us, but somewhere in my heart, a little part of me will always be grateful that our paths crossed. 🌼✨</p>
+
+  <p>I loved you, I really did. And even as I say goodbye, I hope the world is always a little kinder to you, your smile never loses its light, and you always find reasons to be happy. 🌈💫</p>
+
+  <p>Take care of yourself, my favourite person. ❤️🌷</p>
+
+  <p class="sign">Suraj 🤍</p>
+</template>
+
+<div class="sky" aria-hidden="true"></div>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<div id="app">
+  <header id="top">
+    <div class="tools">
+      <button id="logout">Log out</button>
+      <button id="low">Feeling low?</button>
+      <button id="music">Music on</button>
+    </div>
+    <div class="progress"><div class="track"><div id="fill"></div></div><span id="count"></span></div>
+  </header>
+  <div id="scroll"><main id="stage"></main></div>
+  <nav id="bottom">
+    <button id="back">Back</button>
+    <button id="replay">Replay</button>
+    <button id="next">Next</button>
+  </nav>
+</div>
+<div id="gate" hidden></div>
+<div id="modal" hidden></div>
+
+<script src="script.js"></script>
+</body>
+</html>
